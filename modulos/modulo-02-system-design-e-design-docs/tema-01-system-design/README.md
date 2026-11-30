@@ -17,3 +17,4 @@
 | 08 | Dados importantes | [Ler documentação](./aula-08-dados-importantes.md) |
 | 09 | Plano de capacidade | [Ler documentação](./aula-09-plano-de-capacidade.md) |
 | 10 | Calculando requests por segundo | [Ler documentação](./aula-10-calculando-requests-por-segundo.md) |
+| 11 | Compras por segundo | [Ler documentação](./aula-11-compras-por-segundo.md) |
