@@ -13,3 +13,4 @@
 | 04 | Os seis elementos | [Ler documentação](./aula-04-os-seis-elementos.md) |
 | 05 | Requisitos | [Ler documentação](./aula-05-requisitos.md) |
 | 06 | Mão na massa com requisitos funcionais | [Ler documentação](./aula-06-mao-na-massa-com-requisitos-funcionais.md) |
+| 07 | Requisitos não funcionais e teorema CAP | [Ler documentação](./aula-07-requisitos-nao-funcionais-e-teorema-cap.md) |
