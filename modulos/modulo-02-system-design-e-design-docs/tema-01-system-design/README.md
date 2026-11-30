@@ -21,3 +21,4 @@
 | 12 | Bandwidth | [Ler documentação](./aula-12-bandwidth.md) |
 | 13 | Storage (parte 1) | [Ler documentação](./aula-13-storage-parte-1.md) |
 | 14 | Storage (parte 2) | [Ler documentação](./aula-14-storage-parte-2.md) |
+| 15 | Considerações | [Ler documentação](./aula-15-consideracoes.md) |
