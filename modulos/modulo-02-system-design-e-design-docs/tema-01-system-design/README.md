@@ -12,3 +12,4 @@
 | 03 | System Design no mundo real | [Ler documentação](./aula-03-system-design-no-mundo-real.md) |
 | 04 | Os seis elementos | [Ler documentação](./aula-04-os-seis-elementos.md) |
 | 05 | Requisitos | [Ler documentação](./aula-05-requisitos.md) |
+| 06 | Mão na massa com requisitos funcionais | [Ler documentação](./aula-06-mao-na-massa-com-requisitos-funcionais.md) |
