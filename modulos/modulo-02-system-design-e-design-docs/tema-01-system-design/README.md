@@ -16,3 +16,4 @@
 | 07 | Requisitos não funcionais e teorema CAP | [Ler documentação](./aula-07-requisitos-nao-funcionais-e-teorema-cap.md) |
 | 08 | Dados importantes | [Ler documentação](./aula-08-dados-importantes.md) |
 | 09 | Plano de capacidade | [Ler documentação](./aula-09-plano-de-capacidade.md) |
+| 10 | Calculando requests por segundo | [Ler documentação](./aula-10-calculando-requests-por-segundo.md) |
