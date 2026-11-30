@@ -11,3 +11,4 @@
 | 02 | System Design nas big techs | [Ler documentação](./aula-02-system-design-nas-big-techs.md) |
 | 03 | System Design no mundo real | [Ler documentação](./aula-03-system-design-no-mundo-real.md) |
 | 04 | Os seis elementos | [Ler documentação](./aula-04-os-seis-elementos.md) |
+| 05 | Requisitos | [Ler documentação](./aula-05-requisitos.md) |
