@@ -15,3 +15,4 @@
 | 06 | Mão na massa com requisitos funcionais | [Ler documentação](./aula-06-mao-na-massa-com-requisitos-funcionais.md) |
 | 07 | Requisitos não funcionais e teorema CAP | [Ler documentação](./aula-07-requisitos-nao-funcionais-e-teorema-cap.md) |
 | 08 | Dados importantes | [Ler documentação](./aula-08-dados-importantes.md) |
+| 09 | Plano de capacidade | [Ler documentação](./aula-09-plano-de-capacidade.md) |
