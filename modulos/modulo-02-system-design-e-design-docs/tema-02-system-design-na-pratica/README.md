@@ -9,3 +9,4 @@
 | --- | --- | --- |
 | 01 | Premissas | [Ler documentação](./aula-01-premissas.md) |
 | 02 | Modelagem Inicial | [Ler documentação](./aula-02-modelagem-inicial.md) |
+| 03 | Discutindo Modelagem | [Ler documentação](./aula-03-discutindo-modelagem.md) |
