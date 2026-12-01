@@ -1,7 +1,7 @@
 # Tema 02 — System Design na Prática
 
 **Módulo** · [02 — System Design e Design Docs](../README.md)
-**Status** · Em andamento
+**Status** · Concluído
 
 ## Aulas documentadas
 
