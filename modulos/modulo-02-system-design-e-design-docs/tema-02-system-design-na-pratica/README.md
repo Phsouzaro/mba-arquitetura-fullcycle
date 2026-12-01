@@ -18,3 +18,4 @@
 | 09 | Key-Value Store | [Ler documentação](./aula-09-key-value-store.md) |
 | 10 | Resumo da Modelagem | [Ler documentação](./aula-10-resumo-da-modelagem.md) |
 | 11 | API Design | [Ler documentação](./aula-11-api-design.md) |
+| 12 | Serverless | [Ler documentação](./aula-12-serverless.md) |
