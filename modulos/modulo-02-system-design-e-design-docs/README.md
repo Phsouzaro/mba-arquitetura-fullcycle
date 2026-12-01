@@ -13,6 +13,7 @@ Módulo dedicado ao desenho de sistemas e à documentação das decisões de pro
 | Tema | Aulas documentadas | Acesso |
 | --- | ---: | --- |
 | 01 — System Design (concluído) | 15 | [Ver tema](./tema-01-system-design/README.md) |
-| 02 — System Design na Prática (em andamento) | 13 | [Ver tema](./tema-02-system-design-na-pratica/README.md) |
+| 02 — System Design na Prática (concluído) | 13 | [Ver tema](./tema-02-system-design-na-pratica/README.md) |
+| 03 — System Design na Google (em andamento) | 1 | [Ver tema](./tema-03-system-design-na-google/README.md) |
 
 [Voltar ao índice de módulos](../README.md)
