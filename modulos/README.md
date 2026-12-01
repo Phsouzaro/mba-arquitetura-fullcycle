@@ -5,13 +5,13 @@
 | Módulo | Aulas documentadas | Progresso informado | Situação |
 | --- | ---: | ---: | --- |
 | [01 — Fundamentos de Arquitetura de Solução](./modulo-01-fundamentos-arquitetura-solucao/README.md) | 49 | 38% | Em pausa (hold) |
-| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 18 | A informar | Em andamento |
+| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 19 | A informar | Em andamento |
 
 **Última atualização do progresso:** 21/10/2026 (percentual informado, não sincronizado automaticamente).
 
 ## Módulo atual
 
-[System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) — tema atual: [02 — System Design na Prática](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/README.md). Última aula documentada: [Aula 03 — Discutindo Modelagem](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/aula-03-discutindo-modelagem.md).
+[System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) — tema atual: [02 — System Design na Prática](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/README.md). Última aula documentada: [Aula 04 — Modelagem 2](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/aula-04-modelagem-2.md).
 
 ## Ponto de retomada do Módulo 01
 
