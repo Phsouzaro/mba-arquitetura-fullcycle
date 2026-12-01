@@ -8,3 +8,4 @@
 | Aula | Título | Link |
 | --- | --- | --- |
 | 01 | Premissas | [Ler documentação](./aula-01-premissas.md) |
+| 02 | Modelagem Inicial | [Ler documentação](./aula-02-modelagem-inicial.md) |
