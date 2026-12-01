@@ -15,3 +15,4 @@
 | 06 | ACL | [Ler documentação](./aula-06-acl.md) |
 | 07 | Modelagem de Dados | [Ler documentação](./aula-07-modelagem-de-dados.md) |
 | 08 | Modelagem de Dados (Parte 2) | [Ler documentação](./aula-08-modelagem-de-dados-parte-2.md) |
+| 09 | Key-Value Store | [Ler documentação](./aula-09-key-value-store.md) |
