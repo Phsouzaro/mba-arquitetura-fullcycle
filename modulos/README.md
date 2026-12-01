@@ -5,13 +5,13 @@
 | Módulo | Aulas documentadas | Progresso informado | Situação |
 | --- | ---: | ---: | --- |
 | [01 — Fundamentos de Arquitetura de Solução](./modulo-01-fundamentos-arquitetura-solucao/README.md) | 49 | 38% | Em pausa (hold) |
-| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 29 | A informar | Em andamento |
+| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 30 | A informar | Em andamento |
 
 **Última atualização do progresso:** 21/10/2026 (percentual informado, não sincronizado automaticamente).
 
 ## Módulo atual
 
-[System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) — tema atual: [03 — System Design na Google](./modulo-02-system-design-e-design-docs/tema-03-system-design-na-google/README.md). Última aula documentada: [Aula 01 — Apresentação e Fundamentos](./modulo-02-system-design-e-design-docs/tema-03-system-design-na-google/aula-01-apresentacao-e-fundamentos.md).
+[System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) — tema atual: [03 — System Design na Google](./modulo-02-system-design-e-design-docs/tema-03-system-design-na-google/README.md). Última aula documentada: [Aula 02 — Rede e Armazenamento](./modulo-02-system-design-e-design-docs/tema-03-system-design-na-google/aula-02-rede-e-armazenamento.md).
 
 ## Ponto de retomada do Módulo 01
 
