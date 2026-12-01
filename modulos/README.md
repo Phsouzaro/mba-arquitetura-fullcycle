@@ -5,13 +5,13 @@
 | Módulo | Aulas documentadas | Progresso informado | Situação |
 | --- | ---: | ---: | --- |
 | [01 — Fundamentos de Arquitetura de Solução](./modulo-01-fundamentos-arquitetura-solucao/README.md) | 49 | 38% | Em pausa (hold) |
-| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 23 | A informar | Em andamento |
+| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 24 | A informar | Em andamento |
 
 **Última atualização do progresso:** 21/10/2026 (percentual informado, não sincronizado automaticamente).
 
 ## Módulo atual
 
-[System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) — tema atual: [02 — System Design na Prática](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/README.md). Última aula documentada: [Aula 08 — Modelagem de Dados (Parte 2)](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/aula-08-modelagem-de-dados-parte-2.md).
+[System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) — tema atual: [02 — System Design na Prática](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/README.md). Última aula documentada: [Aula 09 — Key-Value Store](./modulo-02-system-design-e-design-docs/tema-02-system-design-na-pratica/aula-09-key-value-store.md).
 
 ## Ponto de retomada do Módulo 01
 
