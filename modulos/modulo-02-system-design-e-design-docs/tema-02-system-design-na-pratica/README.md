@@ -19,3 +19,4 @@
 | 10 | Resumo da Modelagem | [Ler documentação](./aula-10-resumo-da-modelagem.md) |
 | 11 | API Design | [Ler documentação](./aula-11-api-design.md) |
 | 12 | Serverless | [Ler documentação](./aula-12-serverless.md) |
+| 13 | Métricas e Monitoramento | [Ler documentação](./aula-13-metricas-e-monitoramento.md) |
