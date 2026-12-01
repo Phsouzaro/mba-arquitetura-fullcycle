@@ -13,3 +13,4 @@
 | 04 | Modelagem 2 | [Ler documentação](./aula-04-modelagem-2.md) |
 | 05 | Sequencing | [Ler documentação](./aula-05-sequencing.md) |
 | 06 | ACL | [Ler documentação](./aula-06-acl.md) |
+| 07 | Modelagem de Dados | [Ler documentação](./aula-07-modelagem-de-dados.md) |
