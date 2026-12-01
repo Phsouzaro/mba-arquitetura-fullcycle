@@ -11,3 +11,4 @@
 | 02 | Modelagem Inicial | [Ler documentação](./aula-02-modelagem-inicial.md) |
 | 03 | Discutindo Modelagem | [Ler documentação](./aula-03-discutindo-modelagem.md) |
 | 04 | Modelagem 2 | [Ler documentação](./aula-04-modelagem-2.md) |
+| 05 | Sequencing | [Ler documentação](./aula-05-sequencing.md) |
