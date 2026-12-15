@@ -4,14 +4,15 @@
 
 | Módulo | Aulas documentadas | Progresso informado | Situação |
 | --- | ---: | ---: | --- |
-| [01 — Fundamentos de Arquitetura de Solução](./modulo-01-fundamentos-arquitetura-solucao/README.md) | 49 | 38% | Em pausa (hold) |
-| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 30 | A informar | Em andamento |
+| [01 — Fundamentos de Arquitetura de Solução](./modulo-01-fundamentos-arquitetura-solucao/README.md) | 49 | 100% | Documentação em pausa |
+| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 59 | 100% | Concluído |
+| [03 — Fundamentos de Arquitetura de Software](./modulo-03-fundamentos-de-arquitetura-de-software/README.md) | 9 | 23% | Em andamento |
 
-**Última atualização do progresso:** 21/10/2026 (percentual informado, não sincronizado automaticamente).
+**117 aulas documentadas.** Percentuais conferidos na Full Cycle em 15/12/2026. Eles medem o avanço no curso. A contagem considera as aulas com documentação própria e exclui materiais e questionários.
 
 ## Módulo atual
 
-[System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) — tema atual: [03 — System Design na Google](./modulo-02-system-design-e-design-docs/tema-03-system-design-na-google/README.md). Última aula documentada: [Aula 02 — Rede e Armazenamento](./modulo-02-system-design-e-design-docs/tema-03-system-design-na-google/aula-02-rede-e-armazenamento.md).
+[Fundamentos de Arquitetura de Software](./modulo-03-fundamentos-de-arquitetura-de-software/README.md) · [Estruturas](./modulo-03-fundamentos-de-arquitetura-de-software/tema-02-estruturas/README.md) · última aula documentada — [Arquitetura como razão](./modulo-03-fundamentos-de-arquitetura-de-software/tema-02-estruturas/aula-02-arquitetura-como-razao.md).
 
 ## Ponto de retomada do Módulo 01
 

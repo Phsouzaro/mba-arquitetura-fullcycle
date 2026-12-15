@@ -1,8 +1,8 @@
 # Módulo 01 — Fundamentos de Arquitetura de Solução
 
 **Curso:** MBA em Arquitetura Full Cycle  
-**Status:** Em pausa (hold)  
-**Progresso informado:** 38% (21/10/2026)
+**Documentação:** Em pausa  
+**Progresso informado:** 100% (15/12/2026)
 
 ## Visão geral
 
@@ -34,4 +34,4 @@ Ainda não cadastrados. Projetos práticos serão vinculados em [projetos](../..
 
 ## Ponto de retomada
 
-O registro foi pausado após a [Aula 05 — Segurança](./tema-05-aws-well-architected-framework/aula-05-seguranca.md), com **49 aulas documentadas** no módulo. Os estudos seguem no [Módulo 02 — System Design e Design Docs](../modulo-02-system-design-e-design-docs/README.md).
+O registro foi pausado após a [Aula 05 — Segurança](./tema-05-aws-well-architected-framework/aula-05-seguranca.md), com **49 aulas documentadas** no módulo. Os estudos seguem no [Módulo 03 — Fundamentos de Arquitetura de Software](../modulo-03-fundamentos-de-arquitetura-de-software/README.md).
