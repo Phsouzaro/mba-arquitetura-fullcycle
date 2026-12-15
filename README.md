@@ -25,8 +25,8 @@ O foco não é apenas registrar *o que* foi estudado, mas explicar **por que**, 
 | Etapa | Status |
 | --- | --- |
 | Estrutura inicial de documentação | Concluída |
-| Cadastro dos módulos reais do MBA | 3 módulos registrados · 117 aulas documentadas |
-| [Módulo 01 — Fundamentos de Arquitetura de Solução](./modulos/modulo-01-fundamentos-arquitetura-solucao/README.md) | 100% cursado · documentação em pausa (49 aulas) |
+| Cadastro dos módulos reais do MBA | 3 módulos registrados · 155 aulas documentadas |
+| [Módulo 01 — Fundamentos de Arquitetura de Solução](./modulos/modulo-01-fundamentos-arquitetura-solucao/README.md) | 100% cursado · 87 aulas documentadas |
 | [Módulo 02 — System Design e Design Docs](./modulos/modulo-02-system-design-e-design-docs/README.md) | 100% cursado · 59 aulas documentadas |
 | [Módulo 03 — Fundamentos de Arquitetura de Software](./modulos/modulo-03-fundamentos-de-arquitetura-de-software/README.md) | 23% cursado · 9 aulas documentadas |
 | Anotações e exercícios | Em construção |

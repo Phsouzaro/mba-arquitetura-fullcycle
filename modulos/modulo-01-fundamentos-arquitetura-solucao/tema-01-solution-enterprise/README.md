@@ -1,12 +1,13 @@
 # Tema 01 — Solution Enterprise
 
 **Módulo:** [01 — Fundamentos de Arquitetura de Solução](../README.md)  
-**Situação:** Concluído — 9 de 9 aulas documentadas
+**Situação:** Concluído — 10 de 10 aulas documentadas
 
 ## Aulas documentadas
 
 | Aula | Título | Link |
 | --- | --- | --- |
+| 00 | Alinhando as expectativas | [Ler documentação](./aula-00-alinhando-as-expectativas.md) |
 | 01 | Introdução | [Ler documentação](./aula-01-introducao.md) |
 | 02 | Software Enterprise como Contexto da Arquitetura de Solução | [Ler documentação](./aula-02-software-enterprise.md) |
 | 03 | Ecossistema Enterprise | [Ler documentação](./aula-03-ecossistema-enterprise.md) |
@@ -34,6 +35,6 @@
 
 ## Fechamento do tema
 
-**Solution Enterprise concluído.** As nove aulas conectam contexto de negócio, governança, atributos de qualidade e integração à operação observável dos sistemas.
+**Solution Enterprise concluído.** As dez aulas conectam contexto de negócio, governança, atributos de qualidade e integração à operação observável dos sistemas.
 
-O módulo 01 permanece em andamento; novos temas serão cadastrados conforme a sequência real do MBA.
+[Voltar ao módulo](../README.md) · [Próximo tema — Solution Architecture](../tema-02-solution-architecture/README.md)

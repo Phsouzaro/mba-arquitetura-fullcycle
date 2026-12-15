@@ -44,4 +44,6 @@
 
 ## Encerramento
 
-**Tema concluído: 16 aulas documentadas.** O estudo conecta necessidades de negócio, domínio, decisões técnicas, organização e documentação orientada a riscos. O módulo continua em andamento; novos temas serão registrados conforme forem apresentados no curso.
+**Tema concluído: 16 aulas documentadas.** O estudo conecta necessidades de negócio, domínio, decisões técnicas, organização e documentação orientada a riscos.
+
+[Voltar ao módulo](../README.md) · [Próximo tema — Design Patterns](../tema-03-design-patterns/README.md)

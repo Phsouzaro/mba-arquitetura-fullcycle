@@ -14,6 +14,7 @@
 | 05 | API Gateway | [Ler documentação](./aula-05-api-gateway.md) |
 | 06 | Arquitetura Baseada em Eventos | [Ler documentação](./aula-06-arquitetura-baseada-em-eventos.md) |
 | 07 | Publish/Subscribe (Pub/Sub) | [Ler documentação](./aula-07-pub-sub.md) |
+| 07B | Backend for Frontend | [Ler documentação](./aula-07b-backend-for-frontend.md) |
 | 08 | Sidecar | [Ler documentação](./aula-08-sidecar.md) |
 | 09 | Service Mesh | [Ler documentação](./aula-09-service-mesh.md) |
 
@@ -31,4 +32,8 @@
 - Sidecar extrai capacidades transversais para componentes adjacentes à aplicação, incluindo logs, mTLS, controle de tráfego e configuração.
 - Service Mesh coordena políticas de comunicação, segurança e observabilidade entre serviços por meio de data plane e control plane.
 
-**Tema concluído com 9 aulas documentadas.** Próximo: [Tema 05 — AWS Well-Architected Framework](../tema-05-aws-well-architected-framework/README.md).
+- O BFF adapta contratos e volume de dados às necessidades de cada canal.
+
+**Tema concluído com 10 aulas documentadas.** Próximo: [Tema 05 — AWS Well-Architected Framework](../tema-05-aws-well-architected-framework/README.md).
+
+[Voltar ao módulo](../README.md) · [Próximo tema — AWS Well-Architected Framework](../tema-05-aws-well-architected-framework/README.md)

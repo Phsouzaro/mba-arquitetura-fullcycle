@@ -1,7 +1,7 @@
 # Tema 03 — Design Patterns
 
 **Módulo:** [01 — Fundamentos de Arquitetura de Solução](../README.md)  
-**Situação:** Em andamento
+**Situação:** Concluído
 
 ## Aulas documentadas
 
@@ -34,4 +34,4 @@
 - Invalidação por TTL, eviction por LRU/MRU/LFU e sincronização por write-through/write-back resolvem problemas distintos de cache.
 - Locks distribuídos coordenam concorrência entre instâncias, mas exigem cuidado com leases, ownership, fencing e alternativas transacionais.
 
-As próximas aulas serão documentadas conforme os resumos forem compartilhados.
+[Voltar ao módulo](../README.md) · [Próximo tema — Design Pattern (2)](../tema-04-design-patterns-2/README.md)

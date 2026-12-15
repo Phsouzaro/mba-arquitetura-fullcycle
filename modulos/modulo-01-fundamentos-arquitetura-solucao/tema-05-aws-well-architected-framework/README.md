@@ -1,7 +1,7 @@
 # Tema 05 — AWS Well-Architected Framework
 
 **Módulo:** [01 — Fundamentos de Arquitetura de Solução](../README.md)  
-**Situação:** Em andamento
+**Situação:** Concluído
 
 ## Aulas documentadas
 
@@ -12,6 +12,15 @@
 | 03 | Excelência Operacional | [Ler documentação](./aula-03-excelencia-operacional.md) |
 | 04 | Princípios da Excelência Operacional | [Ler documentação](./aula-04-principios-da-excelencia-operacional.md) |
 | 05 | Segurança | [Ler documentação](./aula-05-seguranca.md) |
+| 06 | Confiabilidade | [Ler documentação](./aula-06-confiabilidade.md) |
+| 07 | Eficiência e Performance | [Ler documentação](./aula-07-eficiencia-e-performance.md) |
+| 08 | Eficiência e performance — Parte 2 | [Ler documentação](./aula-08-eficiencia-e-performance-parte-2.md) |
+| 09 | Otimização de custos | [Ler documentação](./aula-09-otimizacao-de-custos.md) |
+| 10 | Sustentabilidade | [Ler documentação](./aula-10-sustentabilidade.md) |
+| 11 | Princípios gerais | [Ler documentação](./aula-11-principios-gerais.md) |
+| 12 | Navegando no AWS Well-Architected | [Ler documentação](./aula-12-navegando-no-aws-well-architected.md) |
+| 13 | 10 princípios de design na Azure | [Ler documentação](./aula-13-10-principios-de-design-na-azure.md) |
+| 14 | Fechando o ciclo dos três níveis | [Ler documentação](./aula-14-fechando-o-ciclo-dos-tres-niveis.md) |
 
 ## Aprendizados registrados
 
@@ -23,4 +32,10 @@
 - Operações como código, mudanças reversíveis e exercícios de recuperação ajudam a incorporar o aprendizado ao dia a dia da operação.
 - Segurança combina menor privilégio, rastreabilidade, defesa em camadas, proteção de dados e preparação para incidentes.
 
-As próximas aulas serão documentadas conforme os resumos forem compartilhados.
+
+
+- Confiabilidade depende de recuperação testada e capacidade sob falha.
+- Eficiência, custo e sustentabilidade podem ser avaliados por unidade de trabalho concluída.
+- Os níveis de negócio, solução técnica e implantação conectam requisitos a testes operacionais.
+
+[Voltar ao módulo](../README.md) · [Próximo tema — Observabilidade](../tema-06-observabilidade/README.md)
