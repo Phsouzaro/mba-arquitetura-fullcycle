@@ -7,6 +7,7 @@
 
 | Aula | Título | Link |
 | --- | --- | --- |
+| 00 | Próximos passos | [Ler documentação](./aula-00-proximos-passos.md) |
 | 01 | Premissas | [Ler documentação](./aula-01-premissas.md) |
 | 02 | Modelagem Inicial | [Ler documentação](./aula-02-modelagem-inicial.md) |
 | 03 | Discutindo Modelagem | [Ler documentação](./aula-03-discutindo-modelagem.md) |
@@ -20,3 +21,4 @@
 | 11 | API Design | [Ler documentação](./aula-11-api-design.md) |
 | 12 | Serverless | [Ler documentação](./aula-12-serverless.md) |
 | 13 | Métricas e Monitoramento | [Ler documentação](./aula-13-metricas-e-monitoramento.md) |
+| 14 | Perguntas provocativas | [Ler documentação](./aula-14-perguntas-provocativas.md) |

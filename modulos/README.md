@@ -5,10 +5,10 @@
 | Módulo | Aulas documentadas | Progresso informado | Situação |
 | --- | ---: | ---: | --- |
 | [01 — Fundamentos de Arquitetura de Solução](./modulo-01-fundamentos-arquitetura-solucao/README.md) | 87 | 100% | Concluído |
-| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 59 | 100% | Concluído |
+| [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 62 | 100% | Concluído |
 | [03 — Fundamentos de Arquitetura de Software](./modulo-03-fundamentos-de-arquitetura-de-software/README.md) | 9 | 23% | Em andamento |
 
-**155 aulas documentadas.** Percentuais conferidos na Full Cycle em 15/12/2026. Eles medem o avanço no curso. A contagem considera as aulas com documentação própria e exclui materiais e questionários.
+**158 aulas documentadas.** Percentuais conferidos na Full Cycle em 15/12/2026. Eles medem o avanço no curso. A contagem considera as aulas com documentação própria e exclui materiais e questionários.
 
 ## Módulo atual
 
