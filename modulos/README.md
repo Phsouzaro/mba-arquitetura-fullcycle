@@ -6,13 +6,13 @@
 | --- | ---: | ---: | --- |
 | [01 — Fundamentos de Arquitetura de Solução](./modulo-01-fundamentos-arquitetura-solucao/README.md) | 87 | 100% | Concluído |
 | [02 — System Design e Design Docs](./modulo-02-system-design-e-design-docs/README.md) | 62 | 100% | Concluído |
-| [03 — Fundamentos de Arquitetura de Software](./modulo-03-fundamentos-de-arquitetura-de-software/README.md) | 9 | 23% | Em andamento |
+| [03 — Fundamentos de Arquitetura de Software](./modulo-03-fundamentos-de-arquitetura-de-software/README.md) | 12 | 28% | Em andamento |
 
-**158 aulas documentadas.** Percentuais conferidos na Full Cycle em 15/12/2026. Eles medem o avanço no curso. A contagem considera as aulas com documentação própria e exclui materiais e questionários.
+**161 aulas documentadas.** Percentuais conferidos na Full Cycle em 16/12/2026. Eles medem o avanço no curso. A contagem considera as aulas com documentação própria e exclui materiais e questionários.
 
 ## Módulo atual
 
-[Fundamentos de Arquitetura de Software](./modulo-03-fundamentos-de-arquitetura-de-software/README.md) · [Estruturas](./modulo-03-fundamentos-de-arquitetura-de-software/tema-02-estruturas/README.md) · última aula documentada — [Arquitetura como razão](./modulo-03-fundamentos-de-arquitetura-de-software/tema-02-estruturas/aula-02-arquitetura-como-razao.md).
+[Fundamentos de Arquitetura de Software](./modulo-03-fundamentos-de-arquitetura-de-software/README.md) · [Estruturas](./modulo-03-fundamentos-de-arquitetura-de-software/tema-02-estruturas/README.md) · última aula documentada — [Estrutura de módulos](./modulo-03-fundamentos-de-arquitetura-de-software/tema-02-estruturas/aula-05-estrutura-de-modulos.md).
 
 ## Módulo 01 concluído
 
