@@ -12,3 +12,6 @@
 | 03 | Estruturas Componente conector | [Ler documentação](./aula-03-estruturas-componente-conector.md) |
 | 04 | Resumo componente-conector | [Ler documentação](./aula-04-resumo-componente-conector.md) |
 | 05 | Estrutura de módulos | [Ler documentação](./aula-05-estrutura-de-modulos.md) |
+| 06 | Estrutura de alocação | [Ler documentação](./aula-06-estrutura-de-alocacao.md) |
+| 07 | Exercício mental | [Ler documentação](./aula-07-exercicio-mental.md) |
+| 08 | Efeito Ivory Tower | [Ler documentação](./aula-08-efeito-ivory-tower.md) |
